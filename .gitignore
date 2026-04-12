@@ -413,6 +413,15 @@ FodyWeavers.xsd
 # Windows Installer files from build outputs
 *.cab
 *.msi
+# ... existing content ...
 *.msix
 *.msm
+
+# Invoice Scrapers
+amazon_invoices/
+digitalocean_invoices/
+*.pdf
+config.ini
+do_profile/
+
 *.msp
